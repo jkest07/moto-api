@@ -1,0 +1,16 @@
+# Entornos virtuales
+venv/
+ENV/
+
+# Caché Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bases de datos locales
+*.sqlite3
+
+# Archivos basura del sistema
+.DS_Store
+Thumbs.db
